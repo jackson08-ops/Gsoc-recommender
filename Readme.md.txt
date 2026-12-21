@@ -7,8 +7,8 @@ To build a recommendation system that matches students with relevant GSoC organi
 
 ## Current Progress
 - [x] Scraped GSoC organization data using Selenium.
-- [ ] Data cleaning and preprocessing.
-- [ ] Exploratory Data Analysis.
+- [x] Data cleaning and preprocessing.
+- [x] Exploratory Data Analysis.
 - [ ] Build a recommendation engine.
 - [ ] Evaluate recommendation quality.
 - [ ] Develop an interactive dashboard.
@@ -26,6 +26,3 @@ gsoc-organization-recommender/
 ├── README.md
 └── .gitignore
 ```
-
-## Project Status
-Currently in the data collection stage.
